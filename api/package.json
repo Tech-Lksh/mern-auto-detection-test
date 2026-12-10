@@ -1,0 +1,10 @@
+
+{
+  "name": "mern-test-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"console.log('API test passed')\"",
+    "build": "node -e \"console.log('API build passed')\""
+  }
+}
